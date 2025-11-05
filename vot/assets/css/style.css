@@ -1,0 +1,5 @@
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1 0 auto; }
+.announcement marquee { font-weight: 500; }
+.form-error { color: #dc3545; font-size: 0.9rem; }
+.table-actions i { cursor: pointer; }
